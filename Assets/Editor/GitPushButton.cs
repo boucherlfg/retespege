@@ -81,7 +81,7 @@ public class GitPushWindow : EditorWindow
                 {
                     var (ok, output) = t.Result;
                     status = (ok ? "Done.\n" : "Failed.\n") + output;
-                    if (ok) { message = ""; Debug.Log("[Git] Done.\n" + output); }
+                    if (ok) { message = ""; Debug.Log("[Git] Done.\n" + output); Close(); return; }
                     else Debug.LogError("[Git] Failed.\n" + output);
                 }
                 Repaint();
