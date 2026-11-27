@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bbb1715ace6fd2a4c8688a910968fe5d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniDungeon/Prefabs/Wall-narrow.prefab
+  uploadId: 1042280

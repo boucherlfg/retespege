@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2c469d960af217249b27c13786f4a1fd
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MultiIsland/MultiIsland.unity
+  uploadId: 1042280

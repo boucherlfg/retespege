@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 961b644614a6499d9ed4b785e49dcbfb
+timeCreated: 1740163852
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Runtime/Generators/ChunkSizesConfig.cs
+  uploadId: 1042280

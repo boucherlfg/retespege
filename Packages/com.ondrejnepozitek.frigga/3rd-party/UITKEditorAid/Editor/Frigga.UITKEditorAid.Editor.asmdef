@@ -1,0 +1,22 @@
+{
+    "name": "Frigga.UITKEditorAid.Editor",
+    "rootNamespace": "",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "Unity",
+            "expression": "",
+            "define": "REMOVE_UXML_FACTORIES"
+        }
+    ],
+    "noEngineReferences": false
+}

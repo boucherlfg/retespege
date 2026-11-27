@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a511b0487985d3643aeeb633d16529d7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniDungeon/Prefabs/Wood-structure.prefab
+  uploadId: 1042280

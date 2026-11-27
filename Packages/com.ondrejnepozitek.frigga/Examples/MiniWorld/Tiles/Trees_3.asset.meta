@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 19cd257d7991611488bba110de9e1e93
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniWorld/Tiles/Trees_3.asset
+  uploadId: 1042280

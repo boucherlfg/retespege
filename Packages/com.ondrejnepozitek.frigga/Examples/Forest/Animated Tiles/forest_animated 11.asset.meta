@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: f500ddf1e83dfce47a5684ef866ef233
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/Forest/Animated Tiles/forest_animated
+    11.asset
+  uploadId: 1042280

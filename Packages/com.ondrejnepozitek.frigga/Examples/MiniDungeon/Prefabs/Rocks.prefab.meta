@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bbfa559e3192b654293761bea4d8b13d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniDungeon/Prefabs/Rocks.prefab
+  uploadId: 1042280

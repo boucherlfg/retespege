@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8d28af28b32f46149b4ee60f7ff4ba9a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniWorld/Tiles/CoconutTrees_0.asset
+  uploadId: 1042280

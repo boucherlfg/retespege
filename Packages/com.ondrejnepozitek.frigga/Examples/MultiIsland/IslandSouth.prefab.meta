@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8c4205b0c4b4b3d47b9bf72c9fdb31a1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MultiIsland/IslandSouth.prefab
+  uploadId: 1042280

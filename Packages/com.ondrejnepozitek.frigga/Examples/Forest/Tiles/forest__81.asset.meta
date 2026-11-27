@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e8638dcfa06202a47a6ebd17227fc104
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/Forest/Tiles/forest__81.asset
+  uploadId: 1042280

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 67417663e41f4e1469b1cf92fcdd623a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniWorld/Tiles/CyanHouses_1.asset
+  uploadId: 1042280

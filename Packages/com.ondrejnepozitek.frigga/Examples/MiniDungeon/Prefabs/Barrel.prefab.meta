@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: de14d85d0895a634c9c0a8655f081ad9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniDungeon/Prefabs/Barrel.prefab
+  uploadId: 1042280

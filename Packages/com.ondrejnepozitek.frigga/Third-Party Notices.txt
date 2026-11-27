@@ -1,0 +1,2 @@
+Uses Sylves under the MIT license.
+Uses UITKEditorAid (https://github.com/OscarAbraham/UITKEditorAid) under the MIT license. The bundled copy is trimmed to the parts Frigga uses and patched for newer Unity versions.

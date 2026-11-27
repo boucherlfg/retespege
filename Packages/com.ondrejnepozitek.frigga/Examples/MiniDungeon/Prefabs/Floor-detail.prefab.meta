@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 12fa821020796c44498edef1f37a3680
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniDungeon/Prefabs/Floor-detail.prefab
+  uploadId: 1042280

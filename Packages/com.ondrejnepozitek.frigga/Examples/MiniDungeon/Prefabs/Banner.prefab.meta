@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c3d639a5fcb2cf948b7d93a6c9fb9dc8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniDungeon/Prefabs/Banner.prefab
+  uploadId: 1042280

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 53a4169ec6ee1924b9611d3d5b003b49
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniDungeon/Prefabs/Character-Orc.prefab
+  uploadId: 1042280

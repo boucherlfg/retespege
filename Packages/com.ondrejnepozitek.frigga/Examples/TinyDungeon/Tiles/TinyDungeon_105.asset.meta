@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ba97b937eecfd354985b08ea308faadb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/TinyDungeon/Tiles/TinyDungeon_105.asset
+  uploadId: 1042280

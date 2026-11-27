@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2c4430ef01fa31c4ea7e9e9e181a6372
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniDungeon/Prefabs/Dirt.prefab
+  uploadId: 1042280

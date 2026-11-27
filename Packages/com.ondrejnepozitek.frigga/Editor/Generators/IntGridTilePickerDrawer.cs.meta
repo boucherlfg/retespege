@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: b892369528a24a7a803b1d9b1cd782e1
+timeCreated: 1711959740
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Editor/Generators/IntGridTilePickerDrawer.cs
+  uploadId: 1042280

@@ -1,0 +1,25 @@
+{
+    "name": "Frigga.Examples",
+    "rootNamespace": "Frigga.Examples",
+    "references": [
+        "Frigga",
+        "NavMeshPlus",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.h8man.2d.navmeshplus",
+            "expression": "0.2",
+            "define": "FRIGGA_NAV_MESH_PLUS"
+        }
+    ],
+    "noEngineReferences": false
+}

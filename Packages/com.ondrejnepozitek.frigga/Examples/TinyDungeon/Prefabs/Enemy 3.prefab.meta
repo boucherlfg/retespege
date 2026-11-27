@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f95ddcd9311edd44d80f82717d2f09af
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/TinyDungeon/Prefabs/Enemy
+    3.prefab
+  uploadId: 1042280

@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: a106efe89e2c4c07a69e2d77354b5c61
+timeCreated: 1712505880
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Runtime/Themes/ThemeRunner.cs
+  uploadId: 1042280

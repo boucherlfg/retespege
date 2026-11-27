@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 030d072ea0aaee642a6e84e1bda5ccaf
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/TinyDungeon/Wizard.prefab
+  uploadId: 1042280

@@ -1,0 +1,21 @@
+{
+    "name": "Frigga.Editor",
+    "rootNamespace": "Frigga.Editor",
+    "references": [
+        "Frigga",
+        "Frigga.UITKEditorAid.Editor",
+        "Unity.2D.Tilemap.Editor",
+        "Unity.2D.Tilemap.Extras"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

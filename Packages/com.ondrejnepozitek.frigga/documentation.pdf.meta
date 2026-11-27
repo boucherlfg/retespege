@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b790d89f6f832d044b933b1556bd89f4
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/documentation.pdf
+  uploadId: 1042280

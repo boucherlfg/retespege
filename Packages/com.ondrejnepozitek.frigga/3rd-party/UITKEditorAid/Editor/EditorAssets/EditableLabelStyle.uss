@@ -1,0 +1,7 @@
+/*
+ * This file is intentionally empty.
+ * Frigga does not use the UITKEditorAid component that this style sheet belonged to.
+ * The file is kept so that updating the asset overwrites the old version of this file,
+ * because Unity does not delete files that were removed from an asset when it is updated.
+ * It can be removed in the next major version of Frigga.
+ */

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1fd7b5afca5b78543aa27af9d31f9211
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/3rd-party/Sylves/LICENSE.txt
+  uploadId: 1042280

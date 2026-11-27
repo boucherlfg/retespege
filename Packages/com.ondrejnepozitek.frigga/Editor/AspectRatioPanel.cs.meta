@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 12e000091683479180d7c4465c212a6d
+timeCreated: 1711784096
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Editor/AspectRatioPanel.cs
+  uploadId: 1042280

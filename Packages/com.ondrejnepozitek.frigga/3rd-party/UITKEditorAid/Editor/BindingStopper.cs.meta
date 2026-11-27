@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 08c2b8d1777499a43a88c43dd19997cd
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/3rd-party/UITKEditorAid/Editor/BindingStopper.cs
+  uploadId: 1042280

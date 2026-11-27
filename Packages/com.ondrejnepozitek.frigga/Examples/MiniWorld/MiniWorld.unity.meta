@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7df97e7dde4a5fd4d980d66c73ace39b
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Examples/MiniWorld/MiniWorld.unity
+  uploadId: 1042280

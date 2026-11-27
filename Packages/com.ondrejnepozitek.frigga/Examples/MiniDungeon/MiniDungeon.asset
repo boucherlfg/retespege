@@ -1,0 +1,1394 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &-8194788750917905120
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Texture:3
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 3
+  m_Width: 32
+  m_Height: 32
+  m_CompleteImageSize: 5460
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 6
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 0
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 5460
+  _typelessdata: bce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fffbce45fff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!28 &-5831975971801229371
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Texture:2
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 3
+  m_Width: 32
+  m_Height: 32
+  m_CompleteImageSize: 5460
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 6
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 0
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 5460
+  _typelessdata: 8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff8273a3ff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!114 &-3241503969456505441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07f0350d74b41338d5a76bc9a8d3d4f, type: 3}
+  m_Name: ITile:1
+  m_EditorClassIdentifier: 
+  Name: Wall
+  Color: {r: 0.18394387, g: 0.06058383, b: 0.4792453, a: 1}
+  Value: 1
+  Sprite: {fileID: 9213599354032844798}
+  Texture: {fileID: 2051552592943409106}
+  Theme: {fileID: 11400000}
+  _syncData:
+    Color: {r: 0.18394387, g: 0.06058383, b: 0.4792453, a: 1}
+    CellSize: {x: 1, y: 1, z: 1}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c80d6d417ab466380fe60a103763fd9, type: 3}
+  m_Name: MiniDungeon
+  m_EditorClassIdentifier: 
+  Tiles:
+  - {fileID: -3241503969456505441}
+  - {fileID: 1041509383853725582}
+  - {fileID: 4632957166904717069}
+  Layers:
+  - _id: 1
+    Name: Floors
+    RuleGroups:
+    - _id: 7
+      Name: Floors
+      Rules:
+      - _id: 38
+        IsEnabled: 1
+        Pattern: 000000000000000000000000000000000200000000000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 7818457554107218041, guid: 12fa821020796c44498edef1f37a3680, type: 3}
+        Probability: 10
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 30
+          Threshold: 60
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      - _id: 37
+        IsEnabled: 1
+        Pattern: 000000000000000000000000000000000200000000000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 7818457554107218041, guid: 12fa821020796c44498edef1f37a3680, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 1
+          Seed: 0
+          Scale: 30
+          Threshold: 60
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      - _id: 34
+        IsEnabled: 1
+        Pattern: 000000000000000000000000000000000300000000000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 1679419011868566976, guid: 763bfc6fe6186104da8c6edb8765408b, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 0
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      - _id: 21
+        IsEnabled: 1
+        Pattern: 000000000000000000000000000000000200000000000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 1679419011868566976, guid: 763bfc6fe6186104da8c6edb8765408b, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 0
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      IsEnabled: 1
+  - _id: 44
+    Name: Walls
+    RuleGroups:
+    - _id: 2
+      Name: Walls
+      Rules:
+      - _id: 22
+        IsEnabled: 1
+        Pattern: 000000000200000000000000000000000100000002000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 5954688660992121154, guid: f7b17bec8be63f44ea3b415689117711, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      - _id: 43
+        IsEnabled: 1
+        Pattern: 000000000000000000000000020000000100000002000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 919132149155446097, guid: 39cd2595178776a4881570e487b3ee86, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 90, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      - _id: 20
+        IsEnabled: 1
+        Pattern: 000000000000000000000000000000000100000002000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 5631431816752087338, guid: 92432205a8ba02b4e9fc8a98d863a1ca, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 90, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      - _id: 46
+        IsEnabled: 1
+        Pattern: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 7294393777536296288, guid: 2c4430ef01fa31c4ea7e9e9e181a6372, type: 3}
+        Probability: 100
+        MirrorX: 1
+        MirrorY: 1
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      - _id: 35
+        IsEnabled: 1
+        Pattern: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 7294393777536296288, guid: 2c4430ef01fa31c4ea7e9e9e181a6372, type: 3}
+        Probability: 100
+        MirrorX: 1
+        MirrorY: 1
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      IsEnabled: 1
+  - _id: 10
+    Name: Decorations
+    RuleGroups:
+    - _id: 18
+      Name: Enemies
+      Rules:
+      - _id: 32
+        IsEnabled: 1
+        Pattern: fdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdffffff02000000fdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdfffffffdffffff
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 4077779907716043443, guid: 53a4169ec6ee1924b9611d3d5b003b49, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 1
+          Seed: 0
+          Distance: 5
+        RulePlacement: 00000000
+      IsEnabled: 1
+    - _id: 11
+      Name: Decorations
+      Rules:
+      - _id: 41
+        IsEnabled: 1
+        Pattern: 000000000200000000000000020000000200000002000000000000000200000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 909636663216347276, guid: c4093d679e2a0ea498e9d8e5aae9a52c, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 1
+          Seed: 2
+          Distance: 8
+        RulePlacement: 00000000
+      - _id: 36
+        IsEnabled: 1
+        Pattern: 000000000000000000000000000000000200000000000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 1784194062867625054, guid: 6b697573e62983141a237911303f171a, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 1
+          Seed: 1
+          Distance: 4
+        RulePlacement: 00000000
+      - _id: 27
+        IsEnabled: 1
+        Pattern: 000000000000000000000000010000000200000001000000020000000000000002000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 5473794821795963710, guid: ccd4c33150b398b4cb495468212dec1c, type: 3}
+        Probability: 50
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 0
+          Seed: 0
+          Distance: 2
+        RulePlacement: 000000000400000002000000
+      - _id: 31
+        IsEnabled: 1
+        Pattern: 000000000000000000000000000000000100000002000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 2344000202688293569, guid: c3d639a5fcb2cf948b7d93a6c9fb9dc8, type: 3}
+        Probability: 100
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 270, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 1
+          Seed: 0
+          Distance: 3
+        RulePlacement: 02000000
+      - _id: 30
+        IsEnabled: 1
+        Pattern: 000000000000000000000000010000000200000000000000000000000100000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 8751330932781703517, guid: de14d85d0895a634c9c0a8655f081ad9, type: 3}
+        Probability: 50
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: -0.2, y: 0, z: 0.2}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 1
+          Seed: 0
+          Distance: 2
+        RulePlacement: 00000000
+      - _id: 29
+        IsEnabled: 1
+        Pattern: 000000000200000000000000020000000200000002000000020000000200000002000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 7421627357007320505, guid: 695dc87fe43da8741b71a3dd6ae9a33d, type: 3}
+        Probability: 100
+        MirrorX: 1
+        MirrorY: 1
+        Rotate: 0
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 1
+          Seed: 0
+          Distance: 3
+        RulePlacement: 00000000
+      - _id: 39
+        IsEnabled: 1
+        Pattern: 000000000000000000000000010000000200000001000000000000000000000000000000
+        OutputType: 1
+        Tiles: []
+        GameObjects:
+        - GameObject: {fileID: 3899628267355376955, guid: a511b0487985d3643aeeb633d16529d7, type: 3}
+        Probability: 50
+        MirrorX: 0
+        MirrorY: 0
+        Rotate: 1
+        LockTransform: 0
+        Modulo:
+          ModuloX: 1
+          OffsetX: 0
+          ModuloY: 1
+          OffsetY: 0
+        Transform:
+          Offset: {x: 0, y: 0, z: 0}
+          Rotation: {x: 0, y: 0, z: 0}
+        Perlin:
+          Enabled: 0
+          Seed: 0
+          Scale: 50
+          Threshold: 50
+        BlueNoise:
+          Enabled: 1
+          Seed: 0
+          Distance: 3
+        RulePlacement: 000000000200000004000000
+      IsEnabled: 1
+  CellSwizzle: 1
+  CellSize: {x: 1, y: 1, z: 1}
+  CellGap: {x: 0, y: 0, z: 0}
+  BlueNoiseContainer: {fileID: 11400000, guid: 65ce58a4226ea304192584851cd27b9b, type: 2}
+  DefaultOutputType: 0
+  _nextId: 47
+--- !u!114 &1041509383853725582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07f0350d74b41338d5a76bc9a8d3d4f, type: 3}
+  m_Name: ITile:2
+  m_EditorClassIdentifier: 
+  Name: Floor
+  Color: {r: 0.5083837, g: 0.4512281, b: 0.6377357, a: 1}
+  Value: 2
+  Sprite: {fileID: 5263065508975882872}
+  Texture: {fileID: -5831975971801229371}
+  Theme: {fileID: 11400000}
+  _syncData:
+    Color: {r: 0.5083837, g: 0.4512281, b: 0.6377357, a: 1}
+    CellSize: {x: 1, y: 1, z: 1}
+--- !u!28 &2051552592943409106
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Texture:1
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 3
+  m_Width: 32
+  m_Height: 32
+  m_CompleteImageSize: 5460
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 6
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 0
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 5460
+  _typelessdata: 2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff2f0f7aff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!114 &4632957166904717069
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07f0350d74b41338d5a76bc9a8d3d4f, type: 3}
+  m_Name: ITile:3
+  m_EditorClassIdentifier: 
+  Name: Spawn
+  Color: {r: 0.73700255, g: 0.8960272, b: 0.37334928, a: 1}
+  Value: 3
+  Sprite: {fileID: 6631935498437349188}
+  Texture: {fileID: -8194788750917905120}
+  Theme: {fileID: 11400000}
+  _syncData:
+    Color: {r: 0.73700255, g: 0.8960272, b: 0.37334928, a: 1}
+    CellSize: {x: 1, y: 1, z: 1}
+--- !u!213 &5263065508975882872
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sprite:2
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_AtlasName: 
+  m_PackingTag: 
+  m_RenderDataKey:
+    3fd8f3548efa1d84da3f05893de127da: 5263065508975882872
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: -5831975971801229371}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf00000000000000000000803f0000803f000000000000803f0000803f0000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: -5831975971801229371}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf00000000000000000000803f0000803f000000000000803f0000803f0000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!213 &6631935498437349188
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sprite:3
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_AtlasName: 
+  m_PackingTag: 
+  m_RenderDataKey:
+    3fd8f3548efa1d84da3f05893de127da: 6631935498437349188
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: -8194788750917905120}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf00000000000000000000803f0000803f000000000000803f0000803f0000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: -8194788750917905120}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf00000000000000000000803f0000803f000000000000803f0000803f0000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!213 &9213599354032844798
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sprite:1
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_AtlasName: 
+  m_PackingTag: 
+  m_RenderDataKey:
+    3fd8f3548efa1d84da3f05893de127da: 9213599354032844798
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2051552592943409106}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf00000000000000000000803f0000803f000000000000803f0000803f0000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2051552592943409106}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf00000000000000000000803f0000803f000000000000803f0000803f0000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 

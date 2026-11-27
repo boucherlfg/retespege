@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: ce4647d87ae44306bc3641d7ce176760
+timeCreated: 1736347090
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/Editor/Generators/BiomePickerDrawer.cs
+  uploadId: 1042280

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 9548e7c6b46be8344a62038197e688da
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 227242
+  packageName: Frigga - Procedural Dungeon, Level & Map Generator
+  packageVersion: 1.5.0
+  assetPath: Packages/com.ondrejnepozitek.frigga/3rd-party/UITKEditorAid/Editor/FlexibleSpace.cs
+  uploadId: 1042280
