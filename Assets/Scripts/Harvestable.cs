@@ -18,6 +18,8 @@ public class Harvestable : MonoBehaviour
     [SerializeField] private LootDropper loot;
     [Tooltip("Spawned in its place when it breaks (e.g. a stump). Empty = it just disappears.")]
     [SerializeField] private GameObject remnantPrefab;
+    [Tooltip("Hungry animals may attack this to make it drop food (e.g. berry bush, grass, grain).")]
+    [SerializeField] private bool forageable;
     [Tooltip("Click area size, relative to the object's base. Zero = use the whole sprite.")]
     [SerializeField] private Vector2 clickSize = Vector2.zero;
 
@@ -91,6 +93,35 @@ public class Harvestable : MonoBehaviour
 
         var center = new Vector3(transform.position.x, transform.position.y + clickSize.y * 0.5f, 0f);
         return new Bounds(center, new Vector3(clickSize.x, clickSize.y, 100f));
+    }
+
+    /// <summary>True if an unbroken harvestable (other than <paramref name="ignore"/>) is within <paramref name="radius"/>.</summary>
+    public static bool AnyWithin(Vector2 position, float radius, GameObject ignore = null)
+    {
+        var sqr = radius * radius;
+        foreach (var item in All)
+            if (item.gameObject != ignore && ((Vector2)item.transform.position - position).sqrMagnitude <= sqr)
+                return true;
+        return false;
+    }
+
+    public LootDropper Loot => loot;
+    public bool Forageable => forageable;
+
+    /// <summary>Closest unbroken harvestable within <paramref name="radius"/> that matches <paramref name="filter"/>, or null.</summary>
+    public static Harvestable FindNearest(Vector2 position, float radius, Predicate<Harvestable> filter = null)
+    {
+        Harvestable best = null;
+        var bestSqr = radius * radius;
+        foreach (var item in All)
+        {
+            var sqr = ((Vector2)item.transform.position - position).sqrMagnitude;
+            if (sqr > bestSqr || item.IsBroken || (filter != null && !filter(item))) continue;
+            best = item;
+            bestSqr = sqr;
+        }
+
+        return best;
     }
 
     /// <summary>Returns the harvestable under a world position (closest to its base if several overlap), or null.</summary>

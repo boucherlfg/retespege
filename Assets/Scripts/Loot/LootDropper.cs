@@ -13,6 +13,8 @@ public class LootDropper : MonoBehaviour
     [Tooltip("Offset of the drop origin from the entity's position.")]
     [SerializeField] private Vector2 originOffset = new(0f, 0.15f);
 
+    public LootTable Table => table;
+
     /// <summary>Rolls the loot table and spawns the resulting items around this entity.</summary>
     public void Drop() => DropAt((Vector2)transform.position + originOffset);
 
@@ -24,7 +26,7 @@ public class LootDropper : MonoBehaviour
         {
             for (var i = 0; i < count; i++)
             {
-                var item = Instantiate(itemPrefab, origin, Quaternion.identity);
+                var item = Instantiate(itemPrefab, origin, Quaternion.identity, transform.parent);
                 item.Setup(entry.item);
                 item.Launch(origin, origin + Random.insideUnitCircle * scatterRadius);
             }

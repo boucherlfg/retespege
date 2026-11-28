@@ -14,4 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   displayName: Seed
   sprite: {fileID: 21300000, guid: 3b942c35e03625548b1366408a87a61d, type: 3}
+  edible: 1
+  nutrition: 25
   despawnInto: {fileID: 0}
+  terrainDespawns:
+  - terrain: {fileID: 11400000, guid: 50a85261361e1bc4799dd2adcfa0d6c6, type: 2}
+    prefab: {fileID: 2155996688670670475, guid: 31669cda241e7d6488114378ab9e49e0, type: 3}
+  - terrain: {fileID: 11400000, guid: c4385e23f4848c34290ff982fcca6790, type: 2}
+    prefab: {fileID: 2155996688670670475, guid: c68484dbbbeff534b8605473ff2fa261, type: 3}

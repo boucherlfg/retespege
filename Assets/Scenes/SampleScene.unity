@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 237104858}
   - component: {fileID: 237104857}
   - component: {fileID: 237104856}
+  - component: {fileID: 237104860}
   m_Layer: 0
   m_Name: GOAP
   m_TagString: Untagged
@@ -165,6 +166,7 @@ MonoBehaviour:
   configInitializer: {fileID: 0}
   agentTypeConfigFactories:
   - {fileID: 237104856}
+  - {fileID: 237104860}
 --- !u!114 &237104858
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -192,6 +194,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &237104860
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 237104855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f918b14b663b5264c8e32d6c94fe71f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RabbitAgentTypeFactory
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -658,6 +672,24 @@ MonoBehaviour:
     terrains:
     - {fileID: 11400000, guid: 50a85261361e1bc4799dd2adcfa0d6c6, type: 2}
     amount: 640
+  - label: Bushes
+    prefab: {fileID: 2155996688670670475, guid: 5b1c81fbe0d14c049b85247660067208, type: 3}
+    terrains:
+    - {fileID: 11400000, guid: 50a85261361e1bc4799dd2adcfa0d6c6, type: 2}
+    - {fileID: 11400000, guid: c4385e23f4848c34290ff982fcca6790, type: 2}
+    amount: 200
+  - label: Burrows
+    prefab: {fileID: 5781644832092972434, guid: 3d4d7114d106e24458e7f2ab18c0e94c, type: 3}
+    terrains:
+    - {fileID: 11400000, guid: 50a85261361e1bc4799dd2adcfa0d6c6, type: 2}
+    - {fileID: 11400000, guid: c4385e23f4848c34290ff982fcca6790, type: 2}
+    amount: 20
+  - label: Dens
+    prefab: {fileID: 5781644832092972434, guid: 9e2b6c41a7d04f1b8c35d0a1f27e4b68, type: 3}
+    terrains:
+    - {fileID: 11400000, guid: 50a85261361e1bc4799dd2adcfa0d6c6, type: 2}
+    - {fileID: 11400000, guid: c4385e23f4848c34290ff982fcca6790, type: 2}
+    amount: 5
   jitter: 0.35
   seed: 174551
 --- !u!1660057539 &9223372036854775807

@@ -176,6 +176,13 @@ public class TerrainGenerator : MonoBehaviour
         return map[x * size.y + y];
     }
 
+    /// <summary>Terrain type under a world position (null outside the map or before generation).</summary>
+    public TerrainTypeData TypeAtWorld(Vector3 worldPosition)
+    {
+        if (tilemap == null) return null;
+        return TypeAt(tilemap.WorldToCell(worldPosition));
+    }
+
     public Vector3 CellCenter(Vector3Int cell) => tilemap.GetCellCenterWorld(cell);
 
     /// <summary>
@@ -258,16 +265,16 @@ public class TerrainGenerator : MonoBehaviour
         if (tiles != null)
         {
             foreach (var tile in tiles)
-                if (tile != null) DestroyObject(tile);
+                if (tile != null) DespawnObject(tile);
             tiles = null;
         }
 
-        if (collisionTile != null) DestroyObject(collisionTile);
+        if (collisionTile != null) DespawnObject(collisionTile);
         collisionTile = null;
         collisionTilemap = null;
 
         var existing = transform.Find(GridName);
-        if (existing != null) DestroyObject(existing.gameObject);
+        if (existing != null) DespawnObject(existing.gameObject);
         tilemap = null;
     }
 
@@ -296,7 +303,7 @@ public class TerrainGenerator : MonoBehaviour
         if (!Application.isPlaying) gridObject.hideFlags = HideFlags.DontSave;
     }
 
-    private static void DestroyObject(UnityEngine.Object obj)
+    private static void DespawnObject(UnityEngine.Object obj)
     {
         if (Application.isPlaying) Destroy(obj);
         else DestroyImmediate(obj);

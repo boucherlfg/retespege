@@ -44,6 +44,22 @@ public class DroppedItem : MonoBehaviour
         return best;
     }
 
+    /// <summary>Closest item within <paramref name="radius"/> whose data matches <paramref name="filter"/>, or null.</summary>
+    public static DroppedItem FindNearest(Vector2 position, float radius, System.Predicate<ItemData> filter = null)
+    {
+        DroppedItem best = null;
+        var bestSqr = radius * radius;
+        foreach (var item in All)
+        {
+            var sqr = (item.Position - position).sqrMagnitude;
+            if (sqr > bestSqr || item.Item == null || (filter != null && !filter(item.Item))) continue;
+            best = item;
+            bestSqr = sqr;
+        }
+
+        return best;
+    }
+
     /// <summary>Removes the item from the world (call after adding it to an inventory).</summary>
     public void Consume()
     {
@@ -61,7 +77,11 @@ public class DroppedItem : MonoBehaviour
         gameObject.name = $"Item_{itemData.name}";
 
         var despawner = GetComponent<Despawner>();
-        if (despawner != null) despawner.ReplacementPrefab = itemData.DespawnInto;
+        if (despawner != null)
+        {
+            despawner.ReplacementPrefab = itemData.DespawnInto;
+            despawner.ReplacementResolver = itemData.ResolveDespawn;
+        }
     }
 
     /// <summary>Starts the pop animation from <paramref name="origin"/> to <paramref name="landing"/>.</summary>

@@ -145,4 +145,5 @@ MonoBehaviour:
   hitsToBreak: 1
   loot: {fileID: 3272725179205224734}
   remnantPrefab: {fileID: 0}
+  forageable: 1
   clickSize: {x: 0, y: 0}

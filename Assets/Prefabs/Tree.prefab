@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 8014201893515215873}
   - component: {fileID: 5312696232933717318}
   - component: {fileID: 6522039561296588454}
+  - component: {fileID: 5024982689431301642}
   m_Layer: 0
   m_Name: Tree
   m_TagString: Untagged
@@ -192,4 +193,23 @@ MonoBehaviour:
   table: {fileID: 11400000, guid: cf8d1a50b671e0f4aa9a56a4e3b1fd5b, type: 2}
   itemPrefab: {fileID: 3988328412505871581, guid: 6bef864aa90760b4d9fe0328d216d0fd, type: 3}
   scatterRadius: 0.9
+  originOffset: {x: 0, y: 0.15}
+--- !u!114 &5024982689431301642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7207678958214646835}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 100a59bb9ed710948a7f27212247edb4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PeriodicDropper
+  table: {fileID: 11400000, guid: e913acb251e5fe14aa16b2aafb3362c4, type: 2}
+  itemPrefab: {fileID: 3988328412505871581, guid: 6bef864aa90760b4d9fe0328d216d0fd, type: 3}
+  interval: 60
+  variance: 5
+  minRadius: 0.5
+  maxRadius: 1
   originOffset: {x: 0, y: 0.15}

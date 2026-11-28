@@ -29,6 +29,14 @@ public class LootTable : ScriptableObject
 
     public IReadOnlyList<DropEntry> Entries => entries;
 
+    /// <summary>True if any entry could drop an item matching <paramref name="filter"/>.</summary>
+    public bool CanDrop(Predicate<ItemData> filter)
+    {
+        foreach (var entry in entries)
+            if (entry.item != null && entry.chance > 0f && entry.maxCount > 0 && filter(entry.item)) return true;
+        return false;
+    }
+
     /// <summary>Rolls every entry independently and returns the resulting (entry, count) pairs.</summary>
     public List<(DropEntry entry, int count)> Roll()
     {

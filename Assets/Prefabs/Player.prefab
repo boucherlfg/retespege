@@ -22,6 +22,7 @@ GameObject:
   - component: {fileID: 7313284176404524912}
   - component: {fileID: 2043119953487810088}
   - component: {fileID: 6425928893940913462}
+  - component: {fileID: 7100000000000000003}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -373,3 +374,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory
   slots: []
+--- !u!114 &7100000000000000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4304080146659082319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a1e5d09b3f4a2e8d6b1f4c2a9e7b30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Creature

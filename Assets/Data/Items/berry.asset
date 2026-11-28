@@ -14,4 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   displayName: Berry
   sprite: {fileID: 21300000, guid: f0d3efcfe717d0045a3792db7450c217, type: 3}
-  despawnInto: {fileID: 0}
+  edible: 1
+  nutrition: 25
+  despawnInto: {fileID: 2155996688670670475, guid: 5b1c81fbe0d14c049b85247660067208, type: 3}
+  terrainDespawns: []
